@@ -1,0 +1,52 @@
+.hero {
+  background: linear-gradient(
+    90deg,
+    #5e72e4,
+    #7e57c2
+  );
+
+  color: white;
+
+  text-align: center;
+
+  padding: 60px;
+}
+
+.countries-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(
+      auto-fill,
+      minmax(320px, 1fr)
+    );
+
+  gap: 25px;
+
+  padding: 30px;
+}
+
+.country-card {
+  background: white;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 15px
+    rgba(0, 0, 0, 0.1);
+}
+
+.country-card img {
+  width: 100%;
+
+  height: 220px;
+
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 20px;
+}
